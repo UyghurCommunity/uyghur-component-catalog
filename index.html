@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Component library · Uyghur UI</title>
+  <link rel="icon" href="./catalog/mark.svg">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./catalog/catalog.css">
+  <script type="module" src="./catalog/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#search"></a>
+  <header>
+    <div class="wrap bar">
+      <a href="./" class="brand" lang="en" dir="ltr"><img src="./catalog/mark.svg" width="36" height="36" alt="">Uyghur UI</a>
+      <nav>
+        <a href="./" aria-current="page" id="library"></a>
+        <button id="guide" aria-haspopup="dialog"></button>
+      </nav>
+      <div class="tools">
+        <button id="language"></button>
+        <span class="divider"></span>
+        <button class="symbol" id="theme"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <h1></h1>
+        <p></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="searchbox" role="search">
+          <span id="magnifier"></span>
+          <input type="search" id="search" dir="auto" autocomplete="off">
+          <kbd>/</kbd>
+          <button class="symbol" hidden id="clear"></button>
+        </div>
+        <div id="categories" role="group"></div>
+      </div>
+      <p class="sr" role="status" id="count"></p>
+      <div id="grid"></div>
+      <div id="empty" hidden>
+        <h2></h2>
+        <p></p>
+        <button class="primary" id="reset"></button>
+      </div>
+    </div>
+  </main>
+  <dialog id="sheet" aria-labelledby="heading">
+    <div class="sheet-head">
+      <h2 id="heading"></h2>
+      <button id="close" class="symbol" autofocus></button>
+    </div>
+    <div class="sheet-body"></div>
+  </dialog>
+  <noscript>
+    <div class="wrap noscript">
+      <h1>Uyghur letters globe · <span lang="ug" dir="rtl">ئۇيغۇرچە ھەرپلەر شارى</span></h1>
+      <div class="ug-ui">
+        <div class="ug-globe">
+          <div class="ug-sky">
+            <div class="ug-still" lang="ug" dir="rtl">
+              ا ە<br>ب پ ت ج<br>چ خ د ر ز ژ<br>س ش غ ف ق ك گ ڭ<br>ل م ن ھ و ۇ<br>ۆ ۈ ۋ ې<br>ى ي
+            </div>
+          </div>
+        </div>
+      </div>
+      <p>Enable JavaScript to browse the interactive catalog.</p>
+      <p lang="ug" dir="rtl">كاتالوگنى كۆرۈش ئۈچۈن JavaScript نى قوزغىتىڭ.</p>
+    </div>
+  </noscript>
+</body>
+</html>

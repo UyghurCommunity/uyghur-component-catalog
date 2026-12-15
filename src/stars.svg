@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380">
+  <defs>
+    <path id="spark" d="M0-6Q.4-.4 5 0 .4.4 0 6-.4.4-5 0-.4-.4 0-6Z"/>
+    <path id="field" d="M2 90h.5M93 2h.3M134 34h.1M66 189h.2M95 74h.1M202 156h.1M63 121h.2M235 39h.1M56 24h.5M18 142h.1M172 82h.1M215 135h.2M190 46h.2M112 114h.1M152 169h.2M29 49h.1M94 156h.2M160 142h.3"/>
+  </defs>
+  <g fill="#d6f2ff">
+    <use href="#spark" x="65" y="83"/>
+    <use href="#spark" x="397" y="294"/>
+    <use href="#spark" transform="translate(267 51) scale(.65)"/>
+    <use href="#spark" transform="translate(137 321) scale(.68)"/>
+  </g>
+  <g stroke="#a4d1ff" stroke-linecap="round" stroke-width="1.45">
+    <use href="#field" opacity=".7"/>
+    <use href="#field" opacity=".44" transform="translate(480 190) rotate(180)"/>
+    <use href="#field" opacity=".45" transform="translate(0 190)"/>
+    <use href="#field" opacity=".8" transform="translate(240 380) scale(1 -1)"/>
+  </g>
+</svg>

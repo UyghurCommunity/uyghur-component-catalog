@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 48 48">
+  <defs>
+    <path id="petal" d="M0-24 6.5-17 4-10 0-6-4-10-6.5-17Z"/>
+    <g id="pair"><use href="#petal" fill="#2457ea"/><use href="#petal" transform="rotate(45)" fill="#149de8"/></g>
+  </defs>
+  <use href="#pair"/><use href="#pair" transform="rotate(90)"/><use href="#pair" transform="rotate(180)"/><use href="#pair" transform="rotate(270)"/>
+  <path fill="#2043be" d="M-4 0 0-4 4 0 0 4Z"/>
+</svg>

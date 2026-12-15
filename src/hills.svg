@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 180" preserveAspectRatio="none">
+  <defs>
+    <path id="tree" d="M-1 0v-12q-12-1 1-58 13 57 1 58V0Z"/>
+    <path id="bird" d="M0 1Q7 0 11 6Q15 0 24 0Q16 2 11 10Q6 3 0 1"/>
+  </defs>
+  <g fill="#fff9cd" opacity=".65">
+    <path d="M0 44h164l-36-3c-8-6-19-9-28-8q-21-25-53-4Q12 23 0 37ZM380 72h160V49q-45-13-69 10-15-5-29 7ZM70 68h124l-40-3q-11-9-29-2Z"/>
+  </g>
+  <g fill="#662c54">
+    <use href="#bird" transform="translate(365 22) scale(.85) rotate(12)"/>
+    <use href="#bird" transform="translate(390 35) scale(.55) rotate(-16)"/>
+    <use href="#bird" transform="translate(342 40) scale(.5) rotate(16)"/>
+  </g>
+  <path fill="#f6b373" d="M0 105 88 76 142 93 175 87 242 110 282 101 310 106 370 88 389 90 412 82 479 98 540 80V180H0Z"/>
+  <path fill="#ed8f5d" d="M0 86Q48 60 125 99T290 121Q385 96 421 112T540 100V180H0Z"/>
+  <path fill="#cb5b48" d="M0 116Q92 95 171 126T329 126Q396 112 434 90T540 81V180H0Z"/>
+  <path fill="#9a4149" d="M0 90Q54 94 97 119Q168 151 283 151T458 119L540 102V180H0Z"/>
+  <g fill="#5b2944">
+    <use href="#tree" transform="translate(45 130) scale(.71)"/>
+    <use href="#tree" transform="translate(60 137) scale(1.12)"/>
+    <use href="#tree" transform="translate(74 139) scale(.86)"/>
+    <use href="#tree" transform="translate(93 143) scale(.51)"/>
+    <use href="#tree" transform="translate(438 148) scale(.67)"/>
+    <use href="#tree" transform="translate(452 145) scale(.94)"/>
+    <use href="#tree" transform="translate(470 137) scale(.62)"/>
+    <path d="M0 122C103 125 175 174 285 166S437 140 540 110V180H0Z"/>
+  </g>
+  <path fill="#361f3c" d="M0 139Q135 144 293 179Q475 135 540 141V180H0Z"/>
+</svg>
