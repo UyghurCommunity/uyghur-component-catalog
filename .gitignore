@@ -1,0 +1,9 @@
+.DS_Store
+*.tgz
+node_modules/
+
+.checks/
+release/
+.env
+.env.*
+.npmrc

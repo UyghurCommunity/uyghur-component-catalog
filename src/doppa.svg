@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+  <defs>
+    <g id="side">
+      <path d="M-66-66Q0-116 66-66L0 0Z" fill="#073448" stroke="#ddad69" stroke-width="1.5"/>
+      <path d="M-55-64Q0-102 55-64" fill="none" stroke="#2badab" stroke-dasharray="1.5 2" stroke-width="6"/>
+      <path d="M-51-59Q0-96 51-59" fill="none" stroke="#fff4cb" stroke-width="1.4"/>
+      <path d="M0-76Q-39-52-14-23L0-11 14-23Q39-52 0-76Z" fill="#008b92" stroke="#fff1c1" stroke-width="2"/>
+      <path d="M-2-65C27-43 7-21-5-32S6-50 5-39Q-6-45-5-32C-23-40-7-53-2-65Z" fill="#fff7da"/>
+      <path fill="#f59841" d="M0-58 6-48 0-45-6-48Z"/>
+      <path fill="#56dfc8" d="M-28-59Q-46-50-25-32Q-34-48-28-59M28-59Q46-50 25-32Q34-48 28-59"/>
+      <path fill="#ef7856" d="M34-65 49-58 39-49Z M-34-65 -49-58-39-49Z"/>
+      <path d="M-60-60-14-14" stroke="#e4bf84" stroke-width="2" stroke-dasharray="3 3"/>
+      <path d="m-41-41-11 0 8 8 3-8 0-11 8 8Z" fill="#f6d993"/>
+    </g>
+  </defs>
+  <use href="#side"/><use href="#side" transform="rotate(90)"/><use href="#side" transform="rotate(180)"/><use href="#side" transform="rotate(270)"/>
+  <circle r="14" fill="#f79c49" stroke="#fff0ce" stroke-width="3"/>
+  <path d="M0-12 4-4 12 0 4 4 0 12-4 4-12 0-4-4Z" fill="#8f2131"/>
+</svg>

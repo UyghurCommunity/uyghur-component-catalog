@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+  <defs>
+    <radialGradient id="skin" cx=".35" cy=".23" r=".78">
+      <stop stop-color="#ff785a"/><stop offset=".5" stop-color="#ea1e41"/><stop offset="1" stop-color="#870625"/>
+    </radialGradient>
+    <g id="section">
+      <path d="M-5-4Q-60-30-28-51Q0-69 28-51Q60-30 5-4Z" fill="#ffd29a"/>
+      <g fill="#bf1232" stroke="#fa6957" stroke-width="2">
+        <circle cx="-19" cy="-44" r="7"/><circle cx="0" cy="-48" r="8"/><circle cx="19" cy="-44" r="7"/>
+        <circle cx="-26" cy="-30" r="6"/><circle cx="26" cy="-30" r="6"/><circle cx="10" cy="-31" r="8"/><circle cx="-10" cy="-31" r="8"/>
+        <circle cx="0" cy="-15" r="8"/>
+      </g>
+    </g>
+  </defs>
+  <path d="M-12-56-31-89-7-78 0-97 9-78 31-90 15-55C115-53 108 94 0 94S-111-55-12-56" fill="url(#skin)"/>
+  <path d="M-15-60Q-72-106-89-63Q-67-40-15-60" fill="#077269"/>
+  <path d="M-20-62Q-46-72-84-64" stroke="#95c270" stroke-width="3" fill="none"/>
+  <g transform="translate(0 20)">
+    <circle r="63" fill="#ffe9b9"/>
+    <use href="#section"/><use href="#section" transform="rotate(72)"/><use href="#section" transform="rotate(144)"/><use href="#section" transform="rotate(216)"/><use href="#section" transform="rotate(288)"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <g id="ray">
+      <path fill="#2275e4" d="M0-74 18-55 9-34 0-26-9-34-18-55Z"/>
+      <path fill="#b9eaff" d="M0-68 13-54 7-38 0-32-7-38-13-54Z"/>
+      <path fill="#1752c0" d="M0-62Q17-49 0-36Q-17-49 0-62"/>
+      <path fill="#83dafa" d="M0-56 4-49 0-43-4-49Z"/>
+      <path fill="#174bb6" d="M12-32 21-54 24-48 19-35Z"/>
+      <path fill="#174bb6" d="M-12-32-21-54-24-48-19-35Z"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#ray"/>
+      <use xlink:href="#ray" transform="rotate(45)"/>
+      <path fill="#00b7ca" d="M9-75H33L43-64 26-62Z"/>
+      <path fill="#226fe4" d="M29-58 45-60 42-50 31-43Z"/>
+      <path fill="#00b7ca" d="M47-46 55-49 58-40 55-30Z"/>
+      <path fill="none" stroke="#337bec" stroke-width="2" d="M0-79 23-79 56-79 79-56 79 0"/>
+      <path fill="#2362c3" d="M61-74 74-74 74-61Z"/>
+      <path fill="#00acc8" d="M0-22 13-30 16-16 30-13 22 0 12-5 9-9 5-12Z"/>
+    </g>
+    <g id="star">
+      <use xlink:href="#quarter"/><use xlink:href="#quarter" transform="rotate(90)"/>
+      <use xlink:href="#quarter" transform="rotate(180)"/><use xlink:href="#quarter" transform="rotate(270)"/>
+      <path d="M0-18 5-12 13-13 12-5 18 0 12 5 13 13 5 12 0 18-5 12-13 13-12 5-18 0-12-5-13-13-5-12Z" fill="#204dbd"/>
+      <path d="M0-9 9 0 0 9-9 0Z" fill="#f6fcff"/>
+      <circle r="4" fill="#00aec7"/>
+    </g>
+  </defs>
+  <path fill="#e8f5ff" d="M0 0H160V160H0Z"/>
+  <use xlink:href="#star" transform="translate(80 80)"/>
+  <path fill="#08b8cd" d="M0 0V20L20 0ZM160 0H140L160 20ZM0 160V140L20 160ZM160 160H140L160 140Z"/>
+  <path fill="#134db7" d="M0 0V13L13 0ZM160 0H147L160 13ZM0 160V147L13 160ZM160 160H147L160 147Z"/>
+</svg>

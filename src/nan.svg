@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+  <defs>
+    <radialGradient id="bread" cx=".46" cy=".44" r=".55">
+      <stop stop-color="#efb65d"/><stop offset=".49" stop-color="#f4c875"/><stop offset=".59" stop-color="#ab4715"/>
+      <stop offset=".67" stop-color="#f5ad41"/><stop offset=".79" stop-color="#ffcf68"/><stop offset=".9" stop-color="#d57019"/><stop offset="1" stop-color="#7d300b"/>
+    </radialGradient>
+    <g id="petal">
+      <path d="M0-45Q-18-29 0-11Q18-29 0-45Z" stroke="#ae501b" fill="#dd832c" stroke-width="3" stroke-dasharray="0.1 5" stroke-linecap="round"/>
+      <path d="M-11-86Q-18-78-6-64M-9-85Q-13-77-4-65" stroke="#be5c13" stroke-width="2" fill="none"/>
+      <g fill="#fff0aa" stroke="#bd681f" stroke-width=".6">
+        <ellipse cx="1" cy="-74" rx="1.8" ry="4" transform="rotate(4)"/><ellipse cx="5" cy="-82" rx="1.7" ry="3.5"/><ellipse cx="8" cy="-67" rx="1.7" ry="3.4"/>
+      </g>
+    </g>
+    <g id="quarter"><use href="#petal"/><use href="#petal" transform="rotate(18)"/><use href="#petal" transform="rotate(36)"/><use href="#petal" transform="rotate(54)"/><use href="#petal" transform="rotate(72)"/></g>
+  </defs>
+  <circle r="93" fill="url(#bread)" stroke="#7d350e" stroke-width="2"/>
+  <circle r="50" fill="none" stroke="#923e12" stroke-width="4" stroke-dasharray=".1 7" stroke-linecap="round"/>
+  <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+  <circle r="13" fill="#fbc76b" stroke="#af4d09" stroke-width="2"/><circle r="8" fill="none" stroke="#aa4610" stroke-width="3" stroke-dasharray=".1 5" stroke-linecap="round"/>
+</svg>

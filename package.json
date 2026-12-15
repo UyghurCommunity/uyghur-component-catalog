@@ -1,0 +1,27 @@
+{
+  "name": "uyghur-component-catalog",
+  "version": "0.3.0",
+  "description": "Framework-independent, bilingual UI controls with logical CSS and native JavaScript.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./mountains.svg": "./src/mountains.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "MAP-SOURCE.md"],
+  "sideEffects": ["**/*.css"],
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test test/*.test.js",
+    "test:browser": "node scripts/browser-test.js",
+    "test:pages": "node scripts/browser-test.js --pages",
+    "preview:pages": "node scripts/pages-preview.js",
+    "release:prepare": "node scripts/prepare-release.js"
+  }
+}

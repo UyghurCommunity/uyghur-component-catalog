@@ -1,0 +1,30 @@
+import { bindDialog, bindTabs, bindToggle, bindUI, bindWordDeck, bindLetterGlobe, bindDemoCode, bindLanyard, bindParallaxCard } from 'uyghur-component-catalog'
+
+const button = document.createElement('button')
+const dialog = document.createElement('dialog')
+const group = document.createElement('div')
+bindToggle(button).setPressed(true)
+bindDialog(dialog, { trigger: button }).close('done')
+bindTabs(group).select(button, true)
+bindUI(document).destroy()
+
+const globe = bindLetterGlobe(group, { autoplay: false })
+globe.rotate(30)
+globe.play()
+globe.pause()
+globe.destroy()
+const deck = bindWordDeck(group)
+deck.select(deck.getIndex() + 1)
+deck.destroy()
+
+const tag = bindLanyard(group)
+tag.next()
+tag.flip()
+tag.destroy()
+bindDemoCode(group, { seconds: 30 }).destroy()
+
+const map = bindParallaxCard(group, { maxTilt: 8 })
+map.reset()
+map.open()
+map.close()
+map.destroy()
